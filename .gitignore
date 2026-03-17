@@ -1,0 +1,6 @@
+Runs/
+__pycache__/
+.pycache_local/
+*.pyc
+LATEST_RUN.txt
+.DS_Store
